@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechGirls</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Jost:wght@200;300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="https://em-content.zobj.net/source/apple/279/ribbon_1f380.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="petals"></canvas>
+
+<nav>
+  <div class="nav-logo-wrap">
+    <img src="img/logocomprida.png" alt="Logo" style="height: 70px; width: auto; display: block;">
+  </div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#escudo">O Escudo</a></li>
+    <li><a href="#nome">O Nome</a></li>
+    <li><a href="#integrantes">Integrantes</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+ 
+  <div class="deco-line dl1"></div>
+  <div class="deco-line dl2"></div>
+
+  <div class="shield-wrap reveal" style="transition-delay:0.1s">
+  <img src="img/image.png" alt="Escudo" style="width: 100%; height: auto; display: block;">
+</div>
+
+  <p class="hero-script reveal" style="transition-delay:0.25s">bem-vindo ao nosso mundo</p>
+  <h1 class="hero-title reveal" style="transition-delay:0.4s">Tech<br><em>Girls</em></h1>
+  <p class="hero-sub reveal" style="transition-delay:0.55s">Tecnologia · Beleza · Identidade</p>
+  <div class="hero-cta reveal" style="transition-delay:0.7s">
+    <a href="#escudo" class="btn btn-primary" style="border-radius: 25px;">Conhecer</a>
+    <a href="#integrantes" class="btn btn-ghost" style="border-radius: 25px;">Integrantes</a>
+  </div>
+</section>
+
+<div class="floral-divider">✿ &nbsp; ✦ &nbsp; ✿ &nbsp; ✦ &nbsp; ✿</div>
+
+<section id="escudo">
+  <div class="section-inner escudo-grid">
+    <div class="escudo-visual reveal">
+      <span class="petal-float">🌸</span>
+      <span class="petal-float">✿</span>
+      <span class="petal-float">🌷</span>
+      <div class="shield-wrap reveal">
+        <img src="img/image.png" alt="Escudo" style="width: 100%; height: auto; display: block;">
+     </div>
+    </div>
+    <div class="escudo-content reveal" style="transition-delay:0.2s">
+      <p class="section-label">01 — Símbolo</p>
+      <h2 class="section-title">Sobre o<br>Escudo</h2>
+      <p>O escudo da TechGirls representa proteção, união e identidade do grupo. O formato de escudo simboliza um espaço seguro, onde meninas podem aprender e se desenvolver na área de tecnologia.</p>
+      <p>O laço com o coração no centro representa amizade, apoio e colaboração entre as integrantes. Já a cor rosa destaca o foco no público feminino, mostrando o empoderamento das meninas na tecnologia.</p>
+      <p>Os brilhos ao redor simbolizam criatividade, ideias e novas conquistas. Assim, o escudo representa um ambiente acolhedor que incentiva meninas a participarem e crescerem no mundo da tecnologia.</p>
+
+      <div class="badge-row">
+        <span class="badge">Proteção</span>
+        <span class="badge">Identidade</span>
+        <span class="badge">Força</span>
+        <span class="badge">União</span>
+        <span class="badge">Beleza</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="floral-divider">✿ &nbsp; ✦ &nbsp; ✿ &nbsp; ✦ &nbsp; ✿</div>
+
+<section id="nome">
+  <div class="section-inner nome-layout">
+    <div class="nome-text reveal">
+      <p class="section-label">02 — Identidade</p>
+      <h2 class="section-title">Sobre o<br>Nome</h2>
+      <p>O nome “Tech Girls” representa a inserção, o protagonismo e a valorização da presença feminina no campo da tecnologia.</p>
+      <p>A expressão, que pode ser traduzida como “Garotas da Tecnologia”, vai além de seu significado literal, simbolizando competência, inovação e a capacidade de mulheres atuarem de forma ativa e transformadora</p>
+      <p>O nome reflete valores como empoderamento, equidade e colaboração, evidenciando a importância da diversidade no desenvolvimento tecnológico. Ele também sugere a união entre conhecimento técnico e identidade feminina, demonstrando que a atuação na área de tecnologia não exclui características pessoais, mas as integra de maneira harmoniosa.</p>
+      
+    </div>
+    <div class="reveal" style="transition-delay:0.2s">
+      <div class="nome-big">Rosa</div>
+      <div class="nome-card">
+        <span class="quote-mark">"</span>
+        <p class="nome-quote">Delicadeza não é fraqueza, é a forma mais refinada de força que existe.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="floral-divider">✿ &nbsp; ✦ &nbsp; ✿ &nbsp; ✦ &nbsp; ✿</div>
+
+<section id="integrantes">
+  <div class="section-inner">
+    <p class="section-label reveal">03 — Participantes</p>
+    <h2 class="section-title reveal" style="transition-delay:0.1s">Sobre as<br>Integrantes</h2>
+    <p class="members-intro reveal" style="transition-delay:0.2s">
+      Por trás do escudo, existem pessoas reais, cada uma com sua história, seu talento, sua luz própria. Juntas, formamos algo maior.
+    </p>
+    <div class="members-grid">
+
+      <div class="member-card reveal" style="transition-delay:0.1s">
+        <div class="member-photo">
+          <img src="img/anna.webp" alt="Foto">
+        </div>
+        <div class="member-info">
+          <div class="member-num">— 01</div>
+          <div class="member-name">Anna Clara</div>
+          <div class="member-role">Designer</div>
+          <div class="member-bio">Responsável pela estética do grupo.</div>
+        </div>
+      </div>
+
+      <div class="member-card reveal" style="transition-delay:0.2s">
+        <div class="member-photo">
+          <img src="img/belli.webp" alt="Foto">
+        </div>
+        <div class="member-info">
+          <div class="member-num">— 02</div>
+          <div class="member-name">Isabelli Rodrigues</div>
+          <div class="member-role"></div>
+          <div class="member-bio">Apoio da responsável de design.</div>
+        </div>
+      </div>
+
+      <div class="member-card reveal" style="transition-delay:0.3s">
+        <div class="member-photo">
+          <img src="img/lety.webp" alt="Foto">
+        </div>
+        <div class="member-info">
+          <div class="member-num">— 03</div>
+          <div class="member-name">Letícia Cerial</div>
+          <div class="member-role">Líder Criativa</div>
+          <div class="member-bio">Lidera o grupo e coloca a ordem.</div>
+        </div>
+      </div>
+
+      <div class="member-card reveal" style="transition-delay:0.4s">
+        <div class="member-photo">
+          <img src="img/mel.jpg" alt="Foto">
+        </div>
+        <div class="member-info">
+          <div class="member-num">— 04</div>
+          <div class="member-name">Melanie Giulia</div>
+          <div class="member-role">Progamação</div>
+          <div class="member-bio">Responsável pela criação dos sites.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo-wrap">
+      <img src="img/image.png" alt="Logo" style="width: 50px; height: auto;">
+      <div class="footer-logo">TechGirls</div>
+    </div>
+    <p class="footer-tagline">Força que floresce, elegância que persiste.</p>
+    <div class="footer-orn">✿ &nbsp; ✦ &nbsp; ✿ &nbsp; ✦ &nbsp; ✿</div>
+    <ul class="footer-nav">
+      <li><a href="#escudo">O Escudo</a></li>
+      <li><a href="#nome">O Nome</a></li>
+      <li><a href="#integrantes">Integrantes</a></li>
+    </ul>
+    <div class="footer-line"></div>
+    <div class="footer-copy">© 2024 TechGirls</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
